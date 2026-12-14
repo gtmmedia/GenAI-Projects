@@ -1,0 +1,22 @@
+client/src/App.jsx: JSX transpilation passed
+client/src/main.jsx: JSX transpilation passed
+src/utils/validation.js: syntax passed
+src/utils/errors.js: syntax passed
+src/prompts/tutor.js: syntax passed
+src/server.js: syntax passed
+src/services/tutor.js: syntax passed
+src/services/ai.js: syntax passed
+src/services/memory.js: syntax passed
+src/app.js: syntax passed
+src/config/model.js: syntax passed
+src/routes/tutor.js: syntax passed
+src/controllers/tutor.js: syntax passed
+client/src/chatState.js: syntax passed
+client/src/api.js: syntax passed
+client/vite.config.js: syntax passed
+scripts/mock-model.js: syntax passed
+scripts/trace.js: syntax passed
+scripts/mock-server.js: syntax passed
+scripts/http-evidence.js: syntax passed
+test/tutor.test.js: syntax passed
+test/chat-ui.test.js: syntax passed

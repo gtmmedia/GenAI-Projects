@@ -1,0 +1,7 @@
+import { useState } from 'react';
+export default function ReviewCard({review,disabled,onApprove}) {
+  const [edited,setEdited] = useState(review.draftFeedback);
+  const [confirmed,setConfirmed] = useState(false);
+  const approved = review.status === 'approved';
+  return <article className="panel review"><div className="section-head"><div><p className="eyebrow">REVIEW · {review._id.slice(-6)}</p><small className="muted">{new Date(review.createdAt).toLocaleString()}</small></div><span className={`status ${review.status}`}>{review.status}</span></div><h3>Original AI draft (read-only)</h3><p className="plain draft-text">{review.draftFeedback}</p>{approved ? <><h3>Instructor-approved feedback</h3><p className="plain final-text">{review.finalFeedback}</p><p className="muted small">Approved {new Date(review.approvedAt || review.updatedAt).toLocaleString()}</p></> : <form onSubmit={e => {e.preventDefault(); if (confirmed) onApprove(review._id,edited);}}><fieldset disabled={disabled}><label>Final feedback — edit before approval<textarea required rows={8} maxLength={20000} value={edited} onChange={e => {setEdited(e.target.value);setConfirmed(false);}}/></label><label className="check"><input type="checkbox" checked={confirmed} onChange={e => setConfirmed(e.target.checked)}/>I have checked the feedback against the supplied evidence.</label><button disabled={!confirmed || !edited.trim()} type="submit">Approve final feedback</button></fieldset></form>}</article>;
+}

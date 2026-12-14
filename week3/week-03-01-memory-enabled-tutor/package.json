@@ -1,0 +1,20 @@
+{
+  "name": "week-03-01-memory-enabled-tutor",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test",
+    "trace": "node scripts/trace.js",
+    "evidence": "node scripts/live-evidence.js"
+  },
+  "dependencies": {
+    "@langchain/core": "^1.2.0",
+    "@langchain/google-genai": "^2.2.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  }
+}

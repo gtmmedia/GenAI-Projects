@@ -1,0 +1,16 @@
+import { writeFile } from 'node:fs/promises';
+import { fakeModels } from '../test/fake-models.js';
+import { createMongoMemory } from '../src/services/mongoMemory.js';
+import { createTutorService } from '../src/services/tutor.js';
+import { createAIService } from '../src/services/ai.js';
+import { mockModel } from './mock-model.js';
+const models=fakeModels(), calls=[];
+const invoke=createAIService(mockModel(calls));
+let service=createTutorService(createMongoMemory(models),invoke);
+await service.chat('synthetic-A','My preferred language is JavaScript.');
+await service.chat('synthetic-B','My preferred language is Python.');
+service=createTutorService(createMongoMemory(models),invoke);
+await service.chat('synthetic-A','Which language?');
+await service.chat('synthetic-B','Which language?');
+const text=JSON.stringify({kind:'Simulated database and provider; real application context assembly. Recreated service, not a real process restart.',modelInputs:calls,conversations:[...models.db.conversations.values()],messages:models.db.messages},null,2);
+console.log(text);await writeFile('evidence/model-input-trace.txt',text+'\n');

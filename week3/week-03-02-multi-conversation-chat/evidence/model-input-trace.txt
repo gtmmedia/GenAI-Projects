@@ -1,0 +1,263 @@
+
+> week-03-02-multi-conversation-chat@1.0.0 trace
+> node scripts/trace.js
+
+SIMULATED PROVIDER / IN-PROCESS FETCH ADAPTER / NOT BROWSER OR REAL HTTP
+{
+  "request": {
+    "url": "/api/tutor/chat",
+    "body": {
+      "conversationId": "9a2eaff0-7baf-4e97-8fbd-c64d35ed5f48",
+      "prompt": "My preferred language is JavaScript."
+    }
+  },
+  "status": 200,
+  "response": {
+    "conversationId": "9a2eaff0-7baf-4e97-8fbd-c64d35ed5f48",
+    "response": "[SIMULATED — not Gemini] Preferred language: JavaScript."
+  }
+}
+{
+  "request": {
+    "url": "/api/tutor/chat",
+    "body": {
+      "conversationId": "9a2eaff0-7baf-4e97-8fbd-c64d35ed5f48",
+      "prompt": "Which language?"
+    }
+  },
+  "status": 200,
+  "response": {
+    "conversationId": "9a2eaff0-7baf-4e97-8fbd-c64d35ed5f48",
+    "response": "[SIMULATED — not Gemini] Preferred language: JavaScript."
+  }
+}
+{
+  "request": {
+    "url": "/api/tutor/chat",
+    "body": {
+      "conversationId": "953f97c3-d5f1-4446-aa1d-db5c09ccbe4f",
+      "prompt": "Which language?"
+    }
+  },
+  "status": 200,
+  "response": {
+    "conversationId": "953f97c3-d5f1-4446-aa1d-db5c09ccbe4f",
+    "response": "[SIMULATED — not Gemini] No preferred language in supplied context."
+  }
+}
+{
+  "request": {
+    "url": "/api/tutor/chat",
+    "body": {
+      "conversationId": "953f97c3-d5f1-4446-aa1d-db5c09ccbe4f",
+      "prompt": "My preferred language is Python."
+    }
+  },
+  "status": 200,
+  "response": {
+    "conversationId": "953f97c3-d5f1-4446-aa1d-db5c09ccbe4f",
+    "response": "[SIMULATED — not Gemini] Preferred language: Python."
+  }
+}
+{
+  "request": {
+    "url": "/api/tutor/chat",
+    "body": {
+      "conversationId": "9a2eaff0-7baf-4e97-8fbd-c64d35ed5f48",
+      "prompt": "simulate-provider-error"
+    }
+  },
+  "status": 502,
+  "response": {
+    "error": "AI provider failed or returned empty text. Please retry."
+  }
+}
+Exact LangChain tuples: [
+  [
+    [
+      "system",
+      "You are a coding tutor. Explain concepts at the learner’s level with small examples. Use only the supplied conversation messages to resolve follow-ups; if the necessary context is absent, say so and ask for clarification. Do not invent prior messages. Be concise and technically accurate."
+    ],
+    [
+      "human",
+      "My preferred language is JavaScript."
+    ]
+  ],
+  [
+    [
+      "system",
+      "You are a coding tutor. Explain concepts at the learner’s level with small examples. Use only the supplied conversation messages to resolve follow-ups; if the necessary context is absent, say so and ask for clarification. Do not invent prior messages. Be concise and technically accurate."
+    ],
+    [
+      "human",
+      "My preferred language is JavaScript."
+    ],
+    [
+      "ai",
+      "[SIMULATED — not Gemini] Preferred language: JavaScript."
+    ],
+    [
+      "human",
+      "Which language?"
+    ]
+  ],
+  [
+    [
+      "system",
+      "You are a coding tutor. Explain concepts at the learner’s level with small examples. Use only the supplied conversation messages to resolve follow-ups; if the necessary context is absent, say so and ask for clarification. Do not invent prior messages. Be concise and technically accurate."
+    ],
+    [
+      "human",
+      "Which language?"
+    ]
+  ],
+  [
+    [
+      "system",
+      "You are a coding tutor. Explain concepts at the learner’s level with small examples. Use only the supplied conversation messages to resolve follow-ups; if the necessary context is absent, say so and ask for clarification. Do not invent prior messages. Be concise and technically accurate."
+    ],
+    [
+      "human",
+      "Which language?"
+    ],
+    [
+      "ai",
+      "[SIMULATED — not Gemini] No preferred language in supplied context."
+    ],
+    [
+      "human",
+      "My preferred language is Python."
+    ]
+  ],
+  [
+    [
+      "system",
+      "You are a coding tutor. Explain concepts at the learner’s level with small examples. Use only the supplied conversation messages to resolve follow-ups; if the necessary context is absent, say so and ask for clarification. Do not invent prior messages. Be concise and technically accurate."
+    ],
+    [
+      "human",
+      "My preferred language is JavaScript."
+    ],
+    [
+      "ai",
+      "[SIMULATED — not Gemini] Preferred language: JavaScript."
+    ],
+    [
+      "human",
+      "Which language?"
+    ],
+    [
+      "ai",
+      "[SIMULATED — not Gemini] Preferred language: JavaScript."
+    ],
+    [
+      "human",
+      "simulate-provider-error"
+    ]
+  ]
+]
+UI state: {
+  "activeId": "9a2eaff0-7baf-4e97-8fbd-c64d35ed5f48",
+  "chats": {
+    "9a2eaff0-7baf-4e97-8fbd-c64d35ed5f48": {
+      "id": "9a2eaff0-7baf-4e97-8fbd-c64d35ed5f48",
+      "title": "My preferred language is JavaScript.",
+      "messages": [
+        {
+          "role": "user",
+          "content": "My preferred language is JavaScript."
+        },
+        {
+          "role": "assistant",
+          "content": "[SIMULATED — not Gemini] Preferred language: JavaScript."
+        },
+        {
+          "role": "user",
+          "content": "Which language?"
+        },
+        {
+          "role": "assistant",
+          "content": "[SIMULATED — not Gemini] Preferred language: JavaScript."
+        }
+      ],
+      "draft": "simulate-provider-error",
+      "error": "HTTP 502: AI provider failed or returned empty text. Please retry."
+    },
+    "953f97c3-d5f1-4446-aa1d-db5c09ccbe4f": {
+      "id": "953f97c3-d5f1-4446-aa1d-db5c09ccbe4f",
+      "title": "Which language?",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Which language?"
+        },
+        {
+          "role": "assistant",
+          "content": "[SIMULATED — not Gemini] No preferred language in supplied context."
+        },
+        {
+          "role": "user",
+          "content": "My preferred language is Python."
+        },
+        {
+          "role": "assistant",
+          "content": "[SIMULATED — not Gemini] Preferred language: Python."
+        }
+      ],
+      "draft": "",
+      "error": ""
+    }
+  },
+  "pending": null
+}
+Server memory: {
+  "A": [
+    {
+      "role": "user",
+      "content": "My preferred language is JavaScript."
+    },
+    {
+      "role": "assistant",
+      "content": "[SIMULATED — not Gemini] Preferred language: JavaScript."
+    },
+    {
+      "role": "user",
+      "content": "Which language?"
+    },
+    {
+      "role": "assistant",
+      "content": "[SIMULATED — not Gemini] Preferred language: JavaScript."
+    }
+  ],
+  "B": [
+    {
+      "role": "user",
+      "content": "Which language?"
+    },
+    {
+      "role": "assistant",
+      "content": "[SIMULATED — not Gemini] No preferred language in supplied context."
+    },
+    {
+      "role": "user",
+      "content": "My preferred language is Python."
+    },
+    {
+      "role": "assistant",
+      "content": "[SIMULATED — not Gemini] Preferred language: Python."
+    }
+  ]
+}
+Simulated refresh UI: {
+  "activeId": "32687a0b-b32f-4fd4-b48f-49e567ba6cac",
+  "chats": {
+    "32687a0b-b32f-4fd4-b48f-49e567ba6cac": {
+      "id": "32687a0b-b32f-4fd4-b48f-49e567ba6cac",
+      "title": "New chat",
+      "messages": [],
+      "draft": "",
+      "error": ""
+    }
+  },
+  "pending": null
+}

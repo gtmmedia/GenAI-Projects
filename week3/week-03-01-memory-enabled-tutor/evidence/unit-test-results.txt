@@ -1,0 +1,98 @@
+
+> week-03-01-memory-enabled-tutor@1.0.0 test
+> node --test
+
+TAP version 13
+# Subtest: stateless follow-up has no previous messages
+ok 1 - stateless follow-up has no previous messages
+  ---
+  duration_ms: 2.680475
+  type: 'test'
+  ...
+# Subtest: global array leaks A history into B (intentional demonstration)
+ok 2 - global array leaks A history into B (intentional demonstration)
+  ---
+  duration_ms: 0.622921
+  type: 'test'
+  ...
+# Subtest: Map selects only matching history for two IDs, with latest prompt once
+ok 3 - Map selects only matching history for two IDs, with latest prompt once
+  ---
+  duration_ms: 0.52823
+  type: 'test'
+  ...
+# Subtest: previous assistant example is included in follow-up
+ok 4 - previous assistant example is included in follow-up
+  ---
+  duration_ms: 0.489792
+  type: 'test'
+  ...
+# Subtest: clearing one ID leaves other untouched and is idempotent
+ok 5 - clearing one ID leaves other untouched and is idempotent
+  ---
+  duration_ms: 0.418095
+  type: 'test'
+  ...
+# Subtest: fresh Map instance has no prior history
+ok 6 - fresh Map instance has no prior history
+  ---
+  duration_ms: 0.166639
+  type: 'test'
+  ...
+# Subtest: separate Node process does not retain RAM history
+ok 7 - separate Node process does not retain RAM history
+  ---
+  duration_ms: 117.087039
+  type: 'test'
+  ...
+# Subtest: invalid IDs and prompts are rejected before provider call
+ok 8 - invalid IDs and prompts are rejected before provider call
+  ---
+  duration_ms: 1.145892
+  type: 'test'
+  ...
+# Subtest: provider failure leaves successful-turn history unchanged
+ok 9 - provider failure leaves successful-turn history unchanged
+  ---
+  duration_ms: 0.765213
+  type: 'test'
+  ...
+# Subtest: blank/missing provider response is not stored
+ok 10 - blank/missing provider response is not stored
+  ---
+  duration_ms: 0.765884
+  type: 'test'
+  ...
+# Subtest: text extraction supports content blocks but excludes metadata
+ok 11 - text extraction supports content blocks but excludes metadata
+  ---
+  duration_ms: 0.26121
+  type: 'test'
+  ...
+# Subtest: read copies cannot mutate stored messages
+ok 12 - read copies cannot mutate stored messages
+  ---
+  duration_ms: 0.178306
+  type: 'test'
+  ...
+# Subtest: overlapping same-ID turn and clear are rejected; another ID can run
+ok 13 - overlapping same-ID turn and clear are rejected; another ID can run
+  ---
+  duration_ms: 0.390474
+  type: 'test'
+  ...
+# Subtest: controller returns required 200 body and 204 on clear
+ok 14 - controller returns required 200 body and 204 on clear
+  ---
+  duration_ms: 0.237275
+  type: 'test'
+  ...
+1..14
+# tests 14
+# suites 0
+# pass 14
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 244.751072

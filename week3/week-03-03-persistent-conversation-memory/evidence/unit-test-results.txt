@@ -1,0 +1,164 @@
+
+> week-03-03-persistent-conversation-memory@1.0.0 test
+> node --test test/*.test.js
+
+TAP version 13
+# Subtest: refresh restores server list and selected transcript
+ok 1 - refresh restores server list and selected transcript
+  ---
+  duration_ms: 12.778453
+  type: 'test'
+  ...
+# Subtest: history hydration opens selected chat without mutating previous state
+ok 2 - history hydration opens selected chat without mutating previous state
+  ---
+  duration_ms: 2.403803
+  type: 'test'
+  ...
+# Subtest: new chat is unsaved and empty; only successful response marks saved
+ok 3 - new chat is unsaved and empty; only successful response marks saved
+  ---
+  duration_ms: 0.69395
+  type: 'test'
+  ...
+# Subtest: existing title survives follow-up and activity order updates
+ok 4 - existing title survives follow-up and activity order updates
+  ---
+  duration_ms: 0.278883
+  type: 'test'
+  ...
+# Subtest: failure retains draft, does not append a reply or mark unsaved chat saved
+ok 5 - failure retains draft, does not append a reply or mark unsaved chat saved
+  ---
+  duration_ms: 0.4078
+  type: 'test'
+  ...
+# Subtest: GET helpers request list and selected transcript; no model call
+ok 6 - GET helpers request list and selected transcript; no model call
+  ---
+  duration_ms: 5.495084
+  type: 'test'
+  ...
+# Subtest: history helper rejects 404 and wrong ID
+ok 7 - history helper rejects 404 and wrong ID
+  ---
+  duration_ms: 2.43677
+  type: 'test'
+  ...
+# Subtest: chat HTTP contract unchanged; sends only ID and prompt
+ok 8 - chat HTTP contract unchanged; sends only ID and prompt
+  ---
+  duration_ms: 1.695525
+  type: 'test'
+  ...
+# Subtest: first turn: one metadata record, two ordered messages and one current prompt
+ok 9 - first turn: one metadata record, two ordered messages and one current prompt
+  ---
+  duration_ms: 12.878156
+  type: 'test'
+  ...
+# Subtest: second turn preserves first title and creation time, updates activity and passes prior assistant
+ok 10 - second turn preserves first title and creation time, updates activity and passes prior assistant
+  ---
+  duration_ms: 3.47172
+  type: 'test'
+  ...
+# Subtest: new service reads prior database history (simulated restart, not real DB)
+ok 11 - new service reads prior database history (simulated restart, not real DB)
+  ---
+  duration_ms: 2.176125
+  type: 'test'
+  ...
+# Subtest: different IDs are isolated, including prototype-like strings
+ok 12 - different IDs are isolated, including prototype-like strings
+  ---
+  duration_ms: 0.943386
+  type: 'test'
+  ...
+# Subtest: history query uses exact ID, compound order, projection and lean; tie breaker is deterministic
+ok 13 - history query uses exact ID, compound order, projection and lean; tie breaker is deterministic
+  ---
+  duration_ms: 0.779275
+  type: 'test'
+  ...
+# Subtest: list sorts latest activity first and returns only public fields, no model invocation
+ok 14 - list sorts latest activity first and returns only public fields, no model invocation
+  ---
+  duration_ms: 4.200442
+  type: 'test'
+  ...
+# Subtest: unknown retrieval returns 404 without calling AI
+ok 15 - unknown retrieval returns 404 without calling AI
+  ---
+  duration_ms: 1.878743
+  type: 'test'
+  ...
+# Subtest: provider rejection leaves existing and new conversation records unchanged
+ok 16 - provider rejection leaves existing and new conversation records unchanged
+  ---
+  duration_ms: 3.818189
+  type: 'test'
+  ...
+# Subtest: empty provider output creates nothing
+ok 17 - empty provider output creates nothing
+  ---
+  duration_ms: 7.076454
+  type: 'test'
+  ...
+# Subtest: database read failure is not a provider failure and invokes no model
+ok 18 - database read failure is not a provider failure and invokes no model
+  ---
+  duration_ms: 4.27863
+  type: 'test'
+  ...
+# Subtest: upsert failure rejects success and creates no messages
+ok 19 - upsert failure rejects success and creates no messages
+  ---
+  duration_ms: 0.420338
+  type: 'test'
+  ...
+# Subtest: insert failure leaves metadata; no false success and no atomicity claim
+ok 20 - insert failure leaves metadata; no false success and no atomicity claim
+  ---
+  duration_ms: 3.814496
+  type: 'test'
+  ...
+# Subtest: ordered insert may leave one message after partial failure
+ok 21 - ordered insert may leave one message after partial failure
+  ---
+  duration_ms: 0.265023
+  type: 'test'
+  ...
+# Subtest: controller rejects invalid IDs and empty/oversized prompts before any query
+ok 22 - controller rejects invalid IDs and empty/oversized prompts before any query
+  ---
+  duration_ms: 1.125964
+  type: 'test'
+  ...
+# Subtest: HTTP success is not sent until database append resolves
+ok 23 - HTTP success is not sent until database append resolves
+  ---
+  duration_ms: 0.348778
+  type: 'test'
+  ...
+# Subtest: same-ID guard rejects overlap; releases on failure; different IDs run independently
+ok 24 - same-ID guard rejects overlap; releases on failure; different IDs run independently
+  ---
+  duration_ms: 0.327182
+  type: 'test'
+  ...
+# Subtest: actual AI adapter transforms stored roles into LangChain tuples
+ok 25 - actual AI adapter transforms stored roles into LangChain tuples
+  ---
+  duration_ms: 0.395271
+  type: 'test'
+  ...
+1..25
+# tests 25
+# suites 0
+# pass 25
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 345.861389

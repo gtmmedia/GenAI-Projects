@@ -1,0 +1,141 @@
+{
+  "kind": "Simulated database and provider; real application context assembly. Recreated service, not a real process restart.",
+  "modelInputs": [
+    [
+      [
+        "system",
+        "You are a coding tutor. Explain concepts at the learner’s level with small examples. Use only the supplied conversation messages to resolve follow-ups; if the necessary context is absent, say so and ask for clarification. Do not invent prior messages. Be concise and technically accurate."
+      ],
+      [
+        "human",
+        "My preferred language is JavaScript."
+      ]
+    ],
+    [
+      [
+        "system",
+        "You are a coding tutor. Explain concepts at the learner’s level with small examples. Use only the supplied conversation messages to resolve follow-ups; if the necessary context is absent, say so and ask for clarification. Do not invent prior messages. Be concise and technically accurate."
+      ],
+      [
+        "human",
+        "My preferred language is Python."
+      ]
+    ],
+    [
+      [
+        "system",
+        "You are a coding tutor. Explain concepts at the learner’s level with small examples. Use only the supplied conversation messages to resolve follow-ups; if the necessary context is absent, say so and ask for clarification. Do not invent prior messages. Be concise and technically accurate."
+      ],
+      [
+        "human",
+        "My preferred language is JavaScript."
+      ],
+      [
+        "ai",
+        "[SIMULATED — not Gemini] Preferred language: JavaScript."
+      ],
+      [
+        "human",
+        "Which language?"
+      ]
+    ],
+    [
+      [
+        "system",
+        "You are a coding tutor. Explain concepts at the learner’s level with small examples. Use only the supplied conversation messages to resolve follow-ups; if the necessary context is absent, say so and ask for clarification. Do not invent prior messages. Be concise and technically accurate."
+      ],
+      [
+        "human",
+        "My preferred language is Python."
+      ],
+      [
+        "ai",
+        "[SIMULATED — not Gemini] Preferred language: Python."
+      ],
+      [
+        "human",
+        "Which language?"
+      ]
+    ]
+  ],
+  "conversations": [
+    {
+      "_id": "synthetic-A",
+      "title": "My preferred language is JavaScript.",
+      "createdAt": "1970-01-01T00:00:01.000Z",
+      "updatedAt": "1970-01-01T00:00:03.000Z"
+    },
+    {
+      "_id": "synthetic-B",
+      "title": "My preferred language is Python.",
+      "createdAt": "1970-01-01T00:00:02.000Z",
+      "updatedAt": "1970-01-01T00:00:04.000Z"
+    }
+  ],
+  "messages": [
+    {
+      "conversationId": "synthetic-A",
+      "role": "user",
+      "content": "My preferred language is JavaScript.",
+      "_id": "00000001",
+      "createdAt": "1970-01-01T00:00:01.000Z",
+      "updatedAt": "1970-01-01T00:00:01.000Z"
+    },
+    {
+      "conversationId": "synthetic-A",
+      "role": "assistant",
+      "content": "[SIMULATED — not Gemini] Preferred language: JavaScript.",
+      "_id": "00000002",
+      "createdAt": "1970-01-01T00:00:01.000Z",
+      "updatedAt": "1970-01-01T00:00:01.000Z"
+    },
+    {
+      "conversationId": "synthetic-B",
+      "role": "user",
+      "content": "My preferred language is Python.",
+      "_id": "00000003",
+      "createdAt": "1970-01-01T00:00:02.000Z",
+      "updatedAt": "1970-01-01T00:00:02.000Z"
+    },
+    {
+      "conversationId": "synthetic-B",
+      "role": "assistant",
+      "content": "[SIMULATED — not Gemini] Preferred language: Python.",
+      "_id": "00000004",
+      "createdAt": "1970-01-01T00:00:02.000Z",
+      "updatedAt": "1970-01-01T00:00:02.000Z"
+    },
+    {
+      "conversationId": "synthetic-A",
+      "role": "user",
+      "content": "Which language?",
+      "_id": "00000005",
+      "createdAt": "1970-01-01T00:00:03.000Z",
+      "updatedAt": "1970-01-01T00:00:03.000Z"
+    },
+    {
+      "conversationId": "synthetic-A",
+      "role": "assistant",
+      "content": "[SIMULATED — not Gemini] Preferred language: JavaScript.",
+      "_id": "00000006",
+      "createdAt": "1970-01-01T00:00:03.000Z",
+      "updatedAt": "1970-01-01T00:00:03.000Z"
+    },
+    {
+      "conversationId": "synthetic-B",
+      "role": "user",
+      "content": "Which language?",
+      "_id": "00000007",
+      "createdAt": "1970-01-01T00:00:04.000Z",
+      "updatedAt": "1970-01-01T00:00:04.000Z"
+    },
+    {
+      "conversationId": "synthetic-B",
+      "role": "assistant",
+      "content": "[SIMULATED — not Gemini] Preferred language: Python.",
+      "_id": "00000008",
+      "createdAt": "1970-01-01T00:00:04.000Z",
+      "updatedAt": "1970-01-01T00:00:04.000Z"
+    }
+  ]
+}

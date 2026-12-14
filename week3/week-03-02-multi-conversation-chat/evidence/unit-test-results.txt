@@ -1,0 +1,170 @@
+
+> week-03-02-multi-conversation-chat@1.0.0 test
+> node --test
+
+TAP version 13
+# Subtest: two sends in A keep the same UUID in the actual API helper payload
+ok 1 - two sends in A keep the same UUID in the actual API helper payload
+  ---
+  duration_ms: 26.666131
+  type: 'test'
+  ...
+# Subtest: new chat has a distinct ID and blank transcript; switching restores A
+ok 2 - new chat has a distinct ID and blank transcript; switching restores A
+  ---
+  duration_ms: 0.639066
+  type: 'test'
+  ...
+# Subtest: new conversation API invocation receives no A context
+ok 3 - new conversation API invocation receives no A context
+  ---
+  duration_ms: 0.752518
+  type: 'test'
+  ...
+# Subtest: in-flight reply after switch is appended only to originating A
+ok 4 - in-flight reply after switch is appended only to originating A
+  ---
+  duration_ms: 0.482811
+  type: 'test'
+  ...
+# Subtest: second send is blocked while pending and origin cannot be deleted
+ok 5 - second send is blocked while pending and origin cannot be deleted
+  ---
+  duration_ms: 0.141294
+  type: 'test'
+  ...
+# Subtest: 502 keeps prior successful UI and backend history and restores draft
+ok 6 - 502 keeps prior successful UI and backend history and restores draft
+  ---
+  duration_ms: 1.466088
+  type: 'test'
+  ...
+# Subtest: failure after switching appears in A only
+ok 7 - failure after switching appears in A only
+  ---
+  duration_ms: 0.419875
+  type: 'test'
+  ...
+# Subtest: reject empty or oversized input and invalid backend IDs
+ok 8 - reject empty or oversized input and invalid backend IDs
+  ---
+  duration_ms: 0.897558
+  type: 'test'
+  ...
+# Subtest: response mismatch, empty response and network failure reject
+ok 9 - response mismatch, empty response and network failure reject
+  ---
+  duration_ms: 2.110002
+  type: 'test'
+  ...
+# Subtest: refresh resets UI while existing server Map retains history
+ok 10 - refresh resets UI while existing server Map retains history
+  ---
+  duration_ms: 0.916787
+  type: 'test'
+  ...
+# Subtest: local deletion does not clear backend; final local deletion creates new blank chat
+ok 11 - local deletion does not clear backend; final local deletion creates new blank chat
+  ---
+  duration_ms: 0.57518
+  type: 'test'
+  ...
+# Subtest: immutable updates retain original state and first-message title
+ok 12 - immutable updates retain original state and first-message title
+  ---
+  duration_ms: 0.236228
+  type: 'test'
+  ...
+# Subtest: stateless follow-up has no previous messages
+ok 13 - stateless follow-up has no previous messages
+  ---
+  duration_ms: 2.441142
+  type: 'test'
+  ...
+# Subtest: global array leaks A history into B (intentional demonstration)
+ok 14 - global array leaks A history into B (intentional demonstration)
+  ---
+  duration_ms: 0.618986
+  type: 'test'
+  ...
+# Subtest: Map selects only matching history for two IDs, with latest prompt once
+ok 15 - Map selects only matching history for two IDs, with latest prompt once
+  ---
+  duration_ms: 0.521138
+  type: 'test'
+  ...
+# Subtest: previous assistant example is included in follow-up
+ok 16 - previous assistant example is included in follow-up
+  ---
+  duration_ms: 0.502811
+  type: 'test'
+  ...
+# Subtest: clearing one ID leaves other untouched and is idempotent
+ok 17 - clearing one ID leaves other untouched and is idempotent
+  ---
+  duration_ms: 1.201146
+  type: 'test'
+  ...
+# Subtest: fresh Map instance has no prior history
+ok 18 - fresh Map instance has no prior history
+  ---
+  duration_ms: 0.208846
+  type: 'test'
+  ...
+# Subtest: separate Node process does not retain RAM history
+ok 19 - separate Node process does not retain RAM history
+  ---
+  duration_ms: 69.365361
+  type: 'test'
+  ...
+# Subtest: invalid IDs and prompts are rejected before provider call
+ok 20 - invalid IDs and prompts are rejected before provider call
+  ---
+  duration_ms: 1.235489
+  type: 'test'
+  ...
+# Subtest: provider failure leaves successful-turn history unchanged
+ok 21 - provider failure leaves successful-turn history unchanged
+  ---
+  duration_ms: 0.871247
+  type: 'test'
+  ...
+# Subtest: blank/missing provider response is not stored
+ok 22 - blank/missing provider response is not stored
+  ---
+  duration_ms: 1.006322
+  type: 'test'
+  ...
+# Subtest: text extraction supports content blocks but excludes metadata
+ok 23 - text extraction supports content blocks but excludes metadata
+  ---
+  duration_ms: 0.214304
+  type: 'test'
+  ...
+# Subtest: read copies cannot mutate stored messages
+ok 24 - read copies cannot mutate stored messages
+  ---
+  duration_ms: 0.181865
+  type: 'test'
+  ...
+# Subtest: overlapping same-ID turn and clear are rejected; another ID can run
+ok 25 - overlapping same-ID turn and clear are rejected; another ID can run
+  ---
+  duration_ms: 0.402859
+  type: 'test'
+  ...
+# Subtest: controller returns required 200 body and 204 on clear
+ok 26 - controller returns required 200 body and 204 on clear
+  ---
+  duration_ms: 0.319293
+  type: 'test'
+  ...
+1..26
+# tests 26
+# suites 0
+# pass 26
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 174.918117

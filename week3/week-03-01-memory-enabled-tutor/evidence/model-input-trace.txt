@@ -1,0 +1,150 @@
+
+> week-03-01-memory-enabled-tutor@1.0.0 trace
+> node scripts/trace.js
+
+
+=== STATELESS — SIMULATED MODEL, NOT GEMINI ===
+
+Conversation A:
+[
+  [
+    "system",
+    "You are a coding tutor. Explain concepts at the learner’s level with small examples. Use only the supplied conversation messages to resolve follow-ups; if the necessary context is absent, say so and ask for clarification. Do not invent prior messages. Be concise and technically accurate."
+  ],
+  [
+    "human",
+    "My preferred language is JavaScript."
+  ]
+]
+
+Conversation B:
+[
+  [
+    "system",
+    "You are a coding tutor. Explain concepts at the learner’s level with small examples. Use only the supplied conversation messages to resolve follow-ups; if the necessary context is absent, say so and ask for clarification. Do not invent prior messages. Be concise and technically accurate."
+  ],
+  [
+    "human",
+    "My preferred language is Python."
+  ]
+]
+
+Conversation A:
+[
+  [
+    "system",
+    "You are a coding tutor. Explain concepts at the learner’s level with small examples. Use only the supplied conversation messages to resolve follow-ups; if the necessary context is absent, say so and ask for clarification. Do not invent prior messages. Be concise and technically accurate."
+  ],
+  [
+    "human",
+    "Which language did I prefer?"
+  ]
+]
+
+=== SHARED ARRAY — SIMULATED MODEL, NOT GEMINI ===
+
+Conversation A:
+[
+  [
+    "system",
+    "You are a coding tutor. Explain concepts at the learner’s level with small examples. Use only the supplied conversation messages to resolve follow-ups; if the necessary context is absent, say so and ask for clarification. Do not invent prior messages. Be concise and technically accurate."
+  ],
+  [
+    "human",
+    "My preferred language is JavaScript."
+  ]
+]
+
+Conversation B:
+[
+  [
+    "system",
+    "You are a coding tutor. Explain concepts at the learner’s level with small examples. Use only the supplied conversation messages to resolve follow-ups; if the necessary context is absent, say so and ask for clarification. Do not invent prior messages. Be concise and technically accurate."
+  ],
+  [
+    "human",
+    "My preferred language is JavaScript."
+  ],
+  [
+    "ai",
+    "Synthetic assistant response (test double)"
+  ],
+  [
+    "human",
+    "My preferred language is Python."
+  ]
+]
+
+Conversation A:
+[
+  [
+    "system",
+    "You are a coding tutor. Explain concepts at the learner’s level with small examples. Use only the supplied conversation messages to resolve follow-ups; if the necessary context is absent, say so and ask for clarification. Do not invent prior messages. Be concise and technically accurate."
+  ],
+  [
+    "human",
+    "My preferred language is JavaScript."
+  ],
+  [
+    "ai",
+    "Synthetic assistant response (test double)"
+  ],
+  [
+    "human",
+    "My preferred language is Python."
+  ],
+  [
+    "ai",
+    "Synthetic assistant response (test double)"
+  ],
+  [
+    "human",
+    "Which language did I prefer?"
+  ]
+]
+
+=== ISOLATED MAP — SIMULATED MODEL, NOT GEMINI ===
+
+Conversation A:
+[
+  [
+    "system",
+    "You are a coding tutor. Explain concepts at the learner’s level with small examples. Use only the supplied conversation messages to resolve follow-ups; if the necessary context is absent, say so and ask for clarification. Do not invent prior messages. Be concise and technically accurate."
+  ],
+  [
+    "human",
+    "My preferred language is JavaScript."
+  ]
+]
+
+Conversation B:
+[
+  [
+    "system",
+    "You are a coding tutor. Explain concepts at the learner’s level with small examples. Use only the supplied conversation messages to resolve follow-ups; if the necessary context is absent, say so and ask for clarification. Do not invent prior messages. Be concise and technically accurate."
+  ],
+  [
+    "human",
+    "My preferred language is Python."
+  ]
+]
+
+Conversation A:
+[
+  [
+    "system",
+    "You are a coding tutor. Explain concepts at the learner’s level with small examples. Use only the supplied conversation messages to resolve follow-ups; if the necessary context is absent, say so and ask for clarification. Do not invent prior messages. Be concise and technically accurate."
+  ],
+  [
+    "human",
+    "My preferred language is JavaScript."
+  ],
+  [
+    "ai",
+    "Synthetic assistant response (test double)"
+  ],
+  [
+    "human",
+    "Which language did I prefer?"
+  ]
+]

@@ -1,0 +1,26 @@
+{
+  "name": "studypilot-server",
+  "version": "1.0.0",
+  "description": "StudyPilot API - Week 2, Assignment 01: Personalized AI Study Plan Generator (preview, confirm, regenerate)",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "start:offline": "node scripts/demo-server-offline.js",
+    "seed": "node scripts/seed.js",
+    "evidence": "node scripts/evidence.js",
+    "test": "node --test",
+    "test:unit": "node --test test/unit/studyDays.test.js test/unit/validators.test.js test/unit/prompt-planner.test.js"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "dependencies": {
+    "@langchain/core": "^1.5.4",
+    "@langchain/google": "^0.2.20",
+    "cors": "^2.8.5",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mongoose": "^9.13.4"
+  }
+}

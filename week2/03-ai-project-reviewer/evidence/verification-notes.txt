@@ -1,0 +1,6 @@
+Executed in the authoring environment:
+- npm test: 15 passed (mock dependencies, not live integration)
+- node --check: all server and client .js files passed syntax checks
+- TypeScript transpileModule: all client JSX files passed syntax checks (not a Vite build)
+- Compose YAML parsed successfully (not executed)
+Not executed: npm install (registry DNS inaccessible), Vite build, MongoDB replica set, live Gemini, browser UI and live evidence script. No live results or screenshots fabricated.

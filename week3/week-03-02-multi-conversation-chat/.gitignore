@@ -1,0 +1,10 @@
+node_modules/
+.env
+.env.*
+!.env.example
+*.log
+coverage/
+evidence/live-results.json
+client/dist/
+evidence/http-mock.json
+evidence/http-live.json

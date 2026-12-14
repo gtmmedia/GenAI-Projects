@@ -1,0 +1,94 @@
+
+> test
+> npm test -w server
+
+
+> test
+> node --test
+
+TAP version 13
+# [ai] invocation failed: Error
+# [ai] invocation failed: Error
+# [ai] invocation failed: Error
+# [server error] Error
+# Subtest: profile validation trims, deduplicates and saves allowed values
+ok 1 - profile validation trims, deduplicates and saves allowed values
+  ---
+  duration_ms: 2.20663
+  type: 'test'
+  ...
+# Subtest: invalid profile topics and levels are rejected
+ok 2 - invalid profile topics and levels are rejected
+  ---
+  duration_ms: 0.607168
+  type: 'test'
+  ...
+# Subtest: generation sends saved profile and exact count, persists result
+ok 3 - generation sends saved profile and exact count, persists result
+  ---
+  duration_ms: 1.011713
+  type: 'test'
+  ...
+# Subtest: difficulty changes with the saved profile
+ok 4 - difficulty changes with the saved profile
+  ---
+  duration_ms: 0.477665
+  type: 'test'
+  ...
+# Subtest: review forwards the actual question and answer, saves feedback and isolates history
+ok 5 - review forwards the actual question and answer, saves feedback and isolates history
+  ---
+  duration_ms: 0.535741
+  type: 'test'
+  ...
+# Subtest: correct, partial, incorrect and adversarial answers remain data, not system instructions
+ok 6 - correct, partial, incorrect and adversarial answers remain data, not system instructions
+  ---
+  duration_ms: 0.42747
+  type: 'test'
+  ...
+# Subtest: invalid counts, invalid IDs, blank answer, invalid rubric never invoke AI
+ok 7 - invalid counts, invalid IDs, blank answer, invalid rubric never invoke AI
+  ---
+  duration_ms: 0.737773
+  type: 'test'
+  ...
+# Subtest: well-formed missing profile returns 404 before AI for both routes
+ok 8 - well-formed missing profile returns 404 before AI for both routes
+  ---
+  duration_ms: 0.183515
+  type: 'test'
+  ...
+# Subtest: provider failure is mapped to 502 and nothing is written
+ok 9 - provider failure is mapped to 502 and nothing is written
+  ---
+  duration_ms: 1.527855
+  type: 'test'
+  ...
+# Subtest: empty text and wrong question count or duplicate questions fail before writes
+ok 10 - empty text and wrong question count or duplicate questions fail before writes
+  ---
+  duration_ms: 0.9765
+  type: 'test'
+  ...
+# Subtest: AI text extraction ignores metadata and handles blocks
+ok 11 - AI text extraction ignores metadata and handles blocks
+  ---
+  duration_ms: 0.381631
+  type: 'test'
+  ...
+# Subtest: database failures map to 500, not provider error
+ok 12 - database failures map to 500, not provider error
+  ---
+  duration_ms: 0.329613
+  type: 'test'
+  ...
+1..12
+# tests 12
+# suites 0
+# pass 12
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 113.970622

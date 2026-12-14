@@ -1,0 +1,32 @@
+{
+  "name": "week-03-02-multi-conversation-chat",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev:server": "node --watch src/server.js",
+    "dev:client": "vite --config client/vite.config.js",
+    "build": "vite build --config client/vite.config.js",
+    "test": "node --test",
+    "trace": "node scripts/trace.js",
+    "dev:mock": "node scripts/mock-server.js",
+    "evidence": "node scripts/http-evidence.js",
+    "evidence:live": "node scripts/http-evidence.js --live"
+  },
+  "dependencies": {
+    "@langchain/core": "^1.2.0",
+    "@langchain/google-genai": "^2.2.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "vite": "^6.1.0",
+    "@vitejs/plugin-react": "^4.3.4"
+  }
+}

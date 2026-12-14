@@ -1,0 +1,111 @@
+
+> test
+> npm test -w server
+
+
+> test
+> node --test
+
+TAP version 13
+# [ai] invocation failed: Error
+# [ai] successful invocation
+# [server error] Error
+# Subtest: valid rubric saved; empty/duplicate/malformed criteria rejected
+ok 1 - valid rubric saved; empty/duplicate/malformed criteria rejected
+  ---
+  duration_ms: 1.781247
+  type: 'test'
+  ...
+# Subtest: submission requires saved rubric, forces pending, allows missing code
+ok 2 - submission requires saved rubric, forces pending, allows missing code
+  ---
+  duration_ms: 0.469707
+  type: 'test'
+  ...
+# Subtest: malformed IDs, empty summary, oversized code/feedback rejected
+ok 3 - malformed IDs, empty summary, oversized code/feedback rejected
+  ---
+  duration_ms: 1.189505
+  type: 'test'
+  ...
+# Subtest: rubric goes in system message; untrusted code only in human message
+ok 4 - rubric goes in system message; untrusted code only in human message
+  ---
+  duration_ms: 0.321701
+  type: 'test'
+  ...
+# Subtest: summary-only prompt explicitly marks absence of code
+ok 5 - summary-only prompt explicitly marks absence of code
+  ---
+  duration_ms: 0.132642
+  type: 'test'
+  ...
+# Subtest: generation fetches saved context and persists draft only
+ok 6 - generation fetches saved context and persists draft only
+  ---
+  duration_ms: 0.47869
+  type: 'test'
+  ...
+# Subtest: invalid or missing submission/rubric never calls model
+ok 7 - invalid or missing submission/rubric never calls model
+  ---
+  duration_ms: 0.225023
+  type: 'test'
+  ...
+# Subtest: provider error returns 502 and does not create a review
+ok 8 - provider error returns 502 and does not create a review
+  ---
+  duration_ms: 1.211138
+  type: 'test'
+  ...
+# Subtest: empty, malformed and oversized AI output not saved
+ok 9 - empty, malformed and oversized AI output not saved
+  ---
+  duration_ms: 0.554286
+  type: 'test'
+  ...
+# Subtest: LangChain adapter extracts text blocks, not metadata
+ok 10 - LangChain adapter extracts text blocks, not metadata
+  ---
+  duration_ms: 1.110033
+  type: 'test'
+  ...
+# Subtest: edit/approve saves final separately, updates submission, calls no AI
+ok 11 - edit/approve saves final separately, updates submission, calls no AI
+  ---
+  duration_ms: 0.608518
+  type: 'test'
+  ...
+# Subtest: approval validation and missing review/submission do not write
+ok 12 - approval validation and missing review/submission do not write
+  ---
+  duration_ms: 0.384577
+  type: 'test'
+  ...
+# Subtest: simulated database failure rolls both approval changes back
+ok 13 - simulated database failure rolls both approval changes back
+  ---
+  duration_ms: 0.223781
+  type: 'test'
+  ...
+# Subtest: second draft and history preserve approved review
+ok 14 - second draft and history preserve approved review
+  ---
+  duration_ms: 0.39314
+  type: 'test'
+  ...
+# Subtest: error handler maps expected errors and sanitizes unexpected DB failures
+ok 15 - error handler maps expected errors and sanitizes unexpected DB failures
+  ---
+  duration_ms: 0.372858
+  type: 'test'
+  ...
+1..15
+# tests 15
+# suites 0
+# pass 15
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 85.44807

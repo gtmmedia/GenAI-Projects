@@ -1,0 +1,16 @@
+{
+  "name": "studypilot-week2-assignment-01",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Week 2, Assignment 01: Personalized AI Study Plan Generator (server + client)",
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "seed": "npm --prefix server run seed",
+    "start:server": "npm --prefix server start",
+    "start:offline": "npm --prefix server run start:offline",
+    "start:client": "npm --prefix client run dev",
+    "evidence": "npm --prefix server run evidence",
+    "test": "npm --prefix server test && npm --prefix client test",
+    "build": "npm --prefix client run build"
+  }
+}
